@@ -1,0 +1,7 @@
+#Product
+#GET http://localhost:4004/odata/v4/productshop/Product?$expand=supplier
+
+#Supplier
+#GET http://localhost:4004/odata/v4/productshop/Supplier
+
+GET  http://localhost:4004/odata/v4/productshop/MyFunction(name='BMW')
